@@ -1,0 +1,1 @@
+# renovation-guide-hq-vanity-2026
